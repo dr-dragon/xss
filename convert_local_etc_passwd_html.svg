@@ -1,5 +1,5 @@
-<svg xmlns="http://w3.org">
-  <script type="text/javascript">
-    window.location.replace("https://example.com");
-  </script>
+<svg viewBox="0 0 200 60" width="200" height="60" xmlns="http://www.w3.org/2000/svg">
+    <rect x="10" y="10" width="180" height="40" rx="8" fill="#2563eb" />
+    <text x="100" y="36" text-anchor="middle" fill="#ffffff" font-size="16">
+  </a>
 </svg>
